@@ -1,0 +1,2222 @@
+[
+  {
+    "slide": 1,
+    "elements": [
+      {
+        "type": "text",
+        "text": "Can past routines predict\nfuture execution scores?",
+        "x": 48,
+        "y": 31,
+        "w": 864,
+        "h": 98,
+        "size": 35,
+        "color": "#1e3037",
+        "bold": true,
+        "align": "left",
+        "role": "title",
+        "href": null
+      },
+      {
+        "type": "line",
+        "x1": 48,
+        "y1": 505,
+        "x2": 912,
+        "y2": 505,
+        "color": "#d5dfe1",
+        "width": 0.6,
+        "dash": false
+      },
+      {
+        "type": "text",
+        "text": "Nathaniel Maretzki · STAT GU 4241",
+        "x": 48,
+        "y": 515,
+        "w": 700,
+        "h": 16,
+        "size": 10.5,
+        "color": "#5a6b71",
+        "bold": false,
+        "align": "left",
+        "role": "footer",
+        "href": null
+      },
+      {
+        "type": "text",
+        "text": "01 / 08",
+        "x": 844,
+        "y": 514,
+        "w": 68,
+        "h": 20,
+        "size": 12,
+        "color": "#5a6b71",
+        "bold": false,
+        "align": "right",
+        "role": "footer",
+        "href": null
+      },
+      {
+        "type": "text",
+        "text": "Elite women's artistic gymnastics · 2022–2023",
+        "x": 49,
+        "y": 131,
+        "w": 850,
+        "h": 25,
+        "size": 17,
+        "color": "#5a6b71",
+        "bold": false,
+        "align": "left",
+        "role": "prose",
+        "href": null
+      },
+      {
+        "type": "figure",
+        "name": "01_history_to_forecast",
+        "x": 48,
+        "y": 174,
+        "w": 864,
+        "h": 299
+      },
+      {
+        "type": "text",
+        "text": "Illustration: beam · last four recorded meet means",
+        "x": 48,
+        "y": 481,
+        "w": 864,
+        "h": 21,
+        "size": 13,
+        "color": "#5a6b71",
+        "bold": false,
+        "align": "left",
+        "role": "caption",
+        "href": null
+      }
+    ]
+  },
+  {
+    "slide": 2,
+    "elements": [
+      {
+        "type": "text",
+        "text": "An audited archive yields 8,392 routines",
+        "x": 48,
+        "y": 31,
+        "w": 864,
+        "h": 55,
+        "size": 30,
+        "color": "#1e3037",
+        "bold": true,
+        "align": "left",
+        "role": "title",
+        "href": null
+      },
+      {
+        "type": "line",
+        "x1": 48,
+        "y1": 505,
+        "x2": 912,
+        "y2": 505,
+        "color": "#d5dfe1",
+        "width": 0.6,
+        "dash": false
+      },
+      {
+        "type": "text",
+        "text": "Nathaniel Maretzki · STAT GU 4241",
+        "x": 48,
+        "y": 515,
+        "w": 700,
+        "h": 16,
+        "size": 10.5,
+        "color": "#5a6b71",
+        "bold": false,
+        "align": "left",
+        "role": "footer",
+        "href": null
+      },
+      {
+        "type": "text",
+        "text": "02 / 08",
+        "x": 844,
+        "y": 514,
+        "w": 68,
+        "h": 20,
+        "size": 12,
+        "color": "#5a6b71",
+        "bold": false,
+        "align": "right",
+        "role": "footer",
+        "href": null
+      },
+      {
+        "type": "text",
+        "text": "Women's records",
+        "x": 48,
+        "y": 115,
+        "w": 210,
+        "h": 26,
+        "size": 18,
+        "color": "#1e3037",
+        "bold": false,
+        "align": "left",
+        "role": "label",
+        "href": null
+      },
+      {
+        "type": "text",
+        "text": "9,302",
+        "x": 48,
+        "y": 147,
+        "w": 210,
+        "h": 58,
+        "size": 44,
+        "color": "#1e3037",
+        "bold": true,
+        "align": "left",
+        "role": "label",
+        "href": null
+      },
+      {
+        "type": "line",
+        "x1": 244,
+        "y1": 178,
+        "x2": 316,
+        "y2": 178,
+        "color": "#246b6b",
+        "width": 2,
+        "dash": false
+      },
+      {
+        "type": "polygon",
+        "points": [
+          [
+            316,
+            178
+          ],
+          [
+            308.0,
+            174.2
+          ],
+          [
+            308.0,
+            181.8
+          ]
+        ],
+        "color": "#246b6b"
+      },
+      {
+        "type": "text",
+        "text": "Audit",
+        "x": 344,
+        "y": 112,
+        "w": 250,
+        "h": 30,
+        "size": 22,
+        "color": "#1e3037",
+        "bold": true,
+        "align": "left",
+        "role": "label",
+        "href": null
+      },
+      {
+        "type": "text",
+        "text": "760 second vaults",
+        "x": 344,
+        "y": 153,
+        "w": 260,
+        "h": 23,
+        "size": 16,
+        "color": "#5a6b71",
+        "bold": false,
+        "align": "left",
+        "role": "label",
+        "href": null
+      },
+      {
+        "type": "text",
+        "text": "135 duplicates",
+        "x": 344,
+        "y": 178,
+        "w": 260,
+        "h": 23,
+        "size": 16,
+        "color": "#5a6b71",
+        "bold": false,
+        "align": "left",
+        "role": "label",
+        "href": null
+      },
+      {
+        "type": "text",
+        "text": "15 flagged records",
+        "x": 344,
+        "y": 203,
+        "w": 260,
+        "h": 23,
+        "size": 16,
+        "color": "#5a6b71",
+        "bold": false,
+        "align": "left",
+        "role": "label",
+        "href": null
+      },
+      {
+        "type": "line",
+        "x1": 594,
+        "y1": 178,
+        "x2": 674,
+        "y2": 178,
+        "color": "#246b6b",
+        "width": 2,
+        "dash": false
+      },
+      {
+        "type": "polygon",
+        "points": [
+          [
+            674,
+            178
+          ],
+          [
+            666.0,
+            174.2
+          ],
+          [
+            666.0,
+            181.8
+          ]
+        ],
+        "color": "#246b6b"
+      },
+      {
+        "type": "text",
+        "text": "Audited routines",
+        "x": 711,
+        "y": 115,
+        "w": 200,
+        "h": 26,
+        "size": 18,
+        "color": "#1e3037",
+        "bold": false,
+        "align": "left",
+        "role": "label",
+        "href": null
+      },
+      {
+        "type": "text",
+        "text": "8,392",
+        "x": 710,
+        "y": 147,
+        "w": 202,
+        "h": 58,
+        "size": 44,
+        "color": "#246b6b",
+        "bold": true,
+        "align": "left",
+        "role": "label",
+        "href": null
+      },
+      {
+        "type": "text",
+        "text": "Varna 2022: Mar → May",
+        "x": 344,
+        "y": 242,
+        "w": 390,
+        "h": 24,
+        "size": 15,
+        "color": "#b56346",
+        "bold": false,
+        "align": "left",
+        "role": "caption",
+        "href": null
+      },
+      {
+        "type": "figure",
+        "name": "02_apparatus_counts",
+        "x": 48,
+        "y": 285,
+        "w": 518,
+        "h": 187
+      },
+      {
+        "type": "text",
+        "text": "872",
+        "x": 640,
+        "y": 287,
+        "w": 85,
+        "h": 50,
+        "size": 34,
+        "color": "#246b6b",
+        "bold": true,
+        "align": "left",
+        "role": "label",
+        "href": null
+      },
+      {
+        "type": "text",
+        "text": "athlete identifiers",
+        "x": 735,
+        "y": 298,
+        "w": 180,
+        "h": 30,
+        "size": 17,
+        "color": "#1e3037",
+        "bold": false,
+        "align": "left",
+        "role": "label",
+        "href": null
+      },
+      {
+        "type": "text",
+        "text": "38",
+        "x": 640,
+        "y": 354,
+        "w": 85,
+        "h": 50,
+        "size": 34,
+        "color": "#246b6b",
+        "bold": true,
+        "align": "left",
+        "role": "label",
+        "href": null
+      },
+      {
+        "type": "text",
+        "text": "competitions",
+        "x": 735,
+        "y": 365,
+        "w": 180,
+        "h": 30,
+        "size": 17,
+        "color": "#1e3037",
+        "bold": false,
+        "align": "left",
+        "role": "label",
+        "href": null
+      },
+      {
+        "type": "text",
+        "text": "4",
+        "x": 640,
+        "y": 421,
+        "w": 85,
+        "h": 50,
+        "size": 34,
+        "color": "#246b6b",
+        "bold": true,
+        "align": "left",
+        "role": "label",
+        "href": null
+      },
+      {
+        "type": "text",
+        "text": "apparatuses",
+        "x": 735,
+        "y": 432,
+        "w": 180,
+        "h": 30,
+        "size": 17,
+        "color": "#1e3037",
+        "bold": false,
+        "align": "left",
+        "role": "label",
+        "href": null
+      }
+    ]
+  },
+  {
+    "slide": 3,
+    "elements": [
+      {
+        "type": "text",
+        "text": "Only completed meets can inform a forecast",
+        "x": 48,
+        "y": 31,
+        "w": 864,
+        "h": 55,
+        "size": 30,
+        "color": "#1e3037",
+        "bold": true,
+        "align": "left",
+        "role": "title",
+        "href": null
+      },
+      {
+        "type": "line",
+        "x1": 48,
+        "y1": 505,
+        "x2": 912,
+        "y2": 505,
+        "color": "#d5dfe1",
+        "width": 0.6,
+        "dash": false
+      },
+      {
+        "type": "text",
+        "text": "Nathaniel Maretzki · STAT GU 4241",
+        "x": 48,
+        "y": 515,
+        "w": 700,
+        "h": 16,
+        "size": 10.5,
+        "color": "#5a6b71",
+        "bold": false,
+        "align": "left",
+        "role": "footer",
+        "href": null
+      },
+      {
+        "type": "text",
+        "text": "03 / 08",
+        "x": 844,
+        "y": 514,
+        "w": 68,
+        "h": 20,
+        "size": 12,
+        "color": "#5a6b71",
+        "bold": false,
+        "align": "right",
+        "role": "footer",
+        "href": null
+      },
+      {
+        "type": "rect",
+        "x": 48,
+        "y": 107,
+        "w": 17,
+        "h": 12,
+        "color": "#246b6b"
+      },
+      {
+        "type": "text",
+        "text": "Train",
+        "x": 73,
+        "y": 103,
+        "w": 120,
+        "h": 24,
+        "size": 15,
+        "color": "#1e3037",
+        "bold": false,
+        "align": "left",
+        "role": "label",
+        "href": null
+      },
+      {
+        "type": "rect",
+        "x": 176,
+        "y": 107,
+        "w": 17,
+        "h": 12,
+        "color": "#bd8936"
+      },
+      {
+        "type": "text",
+        "text": "Validate",
+        "x": 201,
+        "y": 103,
+        "w": 120,
+        "h": 24,
+        "size": 15,
+        "color": "#1e3037",
+        "bold": false,
+        "align": "left",
+        "role": "label",
+        "href": null
+      },
+      {
+        "type": "rect",
+        "x": 335,
+        "y": 107,
+        "w": 17,
+        "h": 12,
+        "color": "#5263a6"
+      },
+      {
+        "type": "text",
+        "text": "Test",
+        "x": 360,
+        "y": 103,
+        "w": 120,
+        "h": 24,
+        "size": 15,
+        "color": "#1e3037",
+        "bold": false,
+        "align": "left",
+        "role": "label",
+        "href": null
+      },
+      {
+        "type": "line",
+        "x1": 174.0,
+        "y1": 158,
+        "x2": 174.0,
+        "y2": 379,
+        "color": "#e9eded",
+        "width": 0.7,
+        "dash": false
+      },
+      {
+        "type": "text",
+        "text": "Feb 2022",
+        "x": 136.0,
+        "y": 139,
+        "w": 76,
+        "h": 21,
+        "size": 14,
+        "color": "#1e3037",
+        "bold": false,
+        "align": "center",
+        "role": "label",
+        "href": null
+      },
+      {
+        "type": "line",
+        "x1": 555.115987460815,
+        "y1": 158,
+        "x2": 555.115987460815,
+        "y2": 379,
+        "color": "#e9eded",
+        "width": 0.7,
+        "dash": false
+      },
+      {
+        "type": "text",
+        "text": "Jan 2023",
+        "x": 517.115987460815,
+        "y": 139,
+        "w": 76,
+        "h": 21,
+        "size": 14,
+        "color": "#1e3037",
+        "bold": false,
+        "align": "center",
+        "role": "label",
+        "href": null
+      },
+      {
+        "type": "line",
+        "x1": 657.8119122257053,
+        "y1": 158,
+        "x2": 657.8119122257053,
+        "y2": 379,
+        "color": "#e9eded",
+        "width": 0.7,
+        "dash": false
+      },
+      {
+        "type": "text",
+        "text": "Apr",
+        "x": 619.8119122257053,
+        "y": 139,
+        "w": 76,
+        "h": 21,
+        "size": 14,
+        "color": "#1e3037",
+        "bold": false,
+        "align": "center",
+        "role": "label",
+        "href": null
+      },
+      {
+        "type": "line",
+        "x1": 727.4169278996866,
+        "y1": 158,
+        "x2": 727.4169278996866,
+        "y2": 379,
+        "color": "#e9eded",
+        "width": 0.7,
+        "dash": false
+      },
+      {
+        "type": "text",
+        "text": "Jun",
+        "x": 689.4169278996866,
+        "y": 139,
+        "w": 76,
+        "h": 21,
+        "size": 14,
+        "color": "#1e3037",
+        "bold": false,
+        "align": "center",
+        "role": "label",
+        "href": null
+      },
+      {
+        "type": "line",
+        "x1": 832.3949843260189,
+        "y1": 158,
+        "x2": 832.3949843260189,
+        "y2": 379,
+        "color": "#e9eded",
+        "width": 0.7,
+        "dash": false
+      },
+      {
+        "type": "text",
+        "text": "Sep",
+        "x": 794.3949843260189,
+        "y": 139,
+        "w": 76,
+        "h": 21,
+        "size": 14,
+        "color": "#1e3037",
+        "bold": false,
+        "align": "center",
+        "role": "label",
+        "href": null
+      },
+      {
+        "type": "line",
+        "x1": 902.0,
+        "y1": 158,
+        "x2": 902.0,
+        "y2": 379,
+        "color": "#e9eded",
+        "width": 0.7,
+        "dash": false
+      },
+      {
+        "type": "text",
+        "text": "Nov",
+        "x": 864.0,
+        "y": 139,
+        "w": 76,
+        "h": 21,
+        "size": 14,
+        "color": "#1e3037",
+        "bold": false,
+        "align": "center",
+        "role": "label",
+        "href": null
+      },
+      {
+        "type": "circle",
+        "x": 482.08777429467085,
+        "y": 171,
+        "r": 2.4,
+        "color": "#849398"
+      },
+      {
+        "type": "circle",
+        "x": 326.90282131661445,
+        "y": 171,
+        "r": 2.4,
+        "color": "#849398"
+      },
+      {
+        "type": "circle",
+        "x": 240.1818181818182,
+        "y": 171,
+        "r": 2.4,
+        "color": "#849398"
+      },
+      {
+        "type": "circle",
+        "x": 232.19435736677116,
+        "y": 171,
+        "r": 2.4,
+        "color": "#849398"
+      },
+      {
+        "type": "circle",
+        "x": 224.20689655172413,
+        "y": 171,
+        "r": 2.4,
+        "color": "#849398"
+      },
+      {
+        "type": "circle",
+        "x": 200.24451410658307,
+        "y": 171,
+        "r": 2.4,
+        "color": "#849398"
+      },
+      {
+        "type": "circle",
+        "x": 207.0909090909091,
+        "y": 171,
+        "r": 2.4,
+        "color": "#849398"
+      },
+      {
+        "type": "circle",
+        "x": 328.04388714733545,
+        "y": 171,
+        "r": 2.4,
+        "color": "#849398"
+      },
+      {
+        "type": "circle",
+        "x": 456.98432601880876,
+        "y": 171,
+        "r": 2.4,
+        "color": "#849398"
+      },
+      {
+        "type": "circle",
+        "x": 320.0564263322884,
+        "y": 171,
+        "r": 2.4,
+        "color": "#849398"
+      },
+      {
+        "type": "circle",
+        "x": 442.1504702194357,
+        "y": 171,
+        "r": 2.4,
+        "color": "#849398"
+      },
+      {
+        "type": "circle",
+        "x": 391.9435736677116,
+        "y": 171,
+        "r": 2.4,
+        "color": "#849398"
+      },
+      {
+        "type": "circle",
+        "x": 448.99686520376173,
+        "y": 171,
+        "r": 2.4,
+        "color": "#849398"
+      },
+      {
+        "type": "circle",
+        "x": 399.9310344827586,
+        "y": 171,
+        "r": 2.4,
+        "color": "#849398"
+      },
+      {
+        "type": "circle",
+        "x": 375.9686520376175,
+        "y": 171,
+        "r": 2.4,
+        "color": "#849398"
+      },
+      {
+        "type": "circle",
+        "x": 304.08150470219437,
+        "y": 171,
+        "r": 2.4,
+        "color": "#849398"
+      },
+      {
+        "type": "circle",
+        "x": 201.38557993730407,
+        "y": 171,
+        "r": 2.4,
+        "color": "#849398"
+      },
+      {
+        "type": "circle",
+        "x": 737.6865203761756,
+        "y": 171,
+        "r": 2.4,
+        "color": "#849398"
+      },
+      {
+        "type": "circle",
+        "x": 865.4858934169279,
+        "y": 171,
+        "r": 2.4,
+        "color": "#5263a6"
+      },
+      {
+        "type": "circle",
+        "x": 720.5705329153604,
+        "y": 171,
+        "r": 2.4,
+        "color": "#849398"
+      },
+      {
+        "type": "circle",
+        "x": 631.5673981191223,
+        "y": 171,
+        "r": 2.4,
+        "color": "#849398"
+      },
+      {
+        "type": "circle",
+        "x": 647.5423197492163,
+        "y": 171,
+        "r": 2.4,
+        "color": "#849398"
+      },
+      {
+        "type": "circle",
+        "x": 687.4796238244514,
+        "y": 171,
+        "r": 2.4,
+        "color": "#849398"
+      },
+      {
+        "type": "circle",
+        "x": 753.6614420062697,
+        "y": 171,
+        "r": 2.4,
+        "color": "#849398"
+      },
+      {
+        "type": "circle",
+        "x": 800.4451410658307,
+        "y": 171,
+        "r": 2.4,
+        "color": "#849398"
+      },
+      {
+        "type": "circle",
+        "x": 615.5924764890283,
+        "y": 171,
+        "r": 2.4,
+        "color": "#849398"
+      },
+      {
+        "type": "circle",
+        "x": 622.4388714733543,
+        "y": 171,
+        "r": 2.4,
+        "color": "#849398"
+      },
+      {
+        "type": "circle",
+        "x": 797.0219435736677,
+        "y": 171,
+        "r": 2.4,
+        "color": "#849398"
+      },
+      {
+        "type": "circle",
+        "x": 735.4043887147336,
+        "y": 171,
+        "r": 2.4,
+        "color": "#849398"
+      },
+      {
+        "type": "circle",
+        "x": 669.2225705329154,
+        "y": 171,
+        "r": 2.4,
+        "color": "#849398"
+      },
+      {
+        "type": "circle",
+        "x": 727.4169278996866,
+        "y": 171,
+        "r": 2.4,
+        "color": "#849398"
+      },
+      {
+        "type": "circle",
+        "x": 823.2664576802508,
+        "y": 171,
+        "r": 2.4,
+        "color": "#849398"
+      },
+      {
+        "type": "circle",
+        "x": 719.4294670846396,
+        "y": 171,
+        "r": 2.4,
+        "color": "#849398"
+      },
+      {
+        "type": "circle",
+        "x": 616.7335423197492,
+        "y": 171,
+        "r": 2.4,
+        "color": "#849398"
+      },
+      {
+        "type": "circle",
+        "x": 377.1097178683386,
+        "y": 171,
+        "r": 2.4,
+        "color": "#849398"
+      },
+      {
+        "type": "circle",
+        "x": 640.6959247648903,
+        "y": 171,
+        "r": 2.4,
+        "color": "#849398"
+      },
+      {
+        "type": "circle",
+        "x": 858.6394984326018,
+        "y": 171,
+        "r": 2.4,
+        "color": "#5263a6"
+      },
+      {
+        "type": "circle",
+        "x": 889.448275862069,
+        "y": 171,
+        "r": 2.4,
+        "color": "#5263a6"
+      },
+      {
+        "type": "text",
+        "text": "Fold 1",
+        "x": 48,
+        "y": 207,
+        "w": 110,
+        "h": 27,
+        "size": 18,
+        "color": "#1e3037",
+        "bold": false,
+        "align": "left",
+        "role": "label",
+        "href": null
+      },
+      {
+        "type": "rect",
+        "x": 174.0,
+        "y": 211,
+        "w": 381.11598746081495,
+        "h": 18,
+        "color": "#246b6b"
+      },
+      {
+        "type": "rect",
+        "x": 556.115987460815,
+        "y": 211,
+        "w": 101.69592476489038,
+        "h": 18,
+        "color": "#bd8936"
+      },
+      {
+        "type": "text",
+        "text": "Fold 2",
+        "x": 48,
+        "y": 249,
+        "w": 110,
+        "h": 27,
+        "size": 18,
+        "color": "#1e3037",
+        "bold": false,
+        "align": "left",
+        "role": "label",
+        "href": null
+      },
+      {
+        "type": "rect",
+        "x": 174.0,
+        "y": 253,
+        "w": 483.8119122257053,
+        "h": 18,
+        "color": "#246b6b"
+      },
+      {
+        "type": "rect",
+        "x": 658.8119122257053,
+        "y": 253,
+        "w": 68.60501567398126,
+        "h": 18,
+        "color": "#bd8936"
+      },
+      {
+        "type": "text",
+        "text": "Fold 3",
+        "x": 48,
+        "y": 291,
+        "w": 110,
+        "h": 27,
+        "size": 18,
+        "color": "#1e3037",
+        "bold": false,
+        "align": "left",
+        "role": "label",
+        "href": null
+      },
+      {
+        "type": "rect",
+        "x": 174.0,
+        "y": 295,
+        "w": 553.4169278996866,
+        "h": 18,
+        "color": "#246b6b"
+      },
+      {
+        "type": "rect",
+        "x": 728.4169278996866,
+        "y": 295,
+        "w": 103.97805642633227,
+        "h": 18,
+        "color": "#bd8936"
+      },
+      {
+        "type": "text",
+        "text": "Final fit",
+        "x": 48,
+        "y": 349,
+        "w": 115,
+        "h": 28,
+        "size": 18,
+        "color": "#1e3037",
+        "bold": true,
+        "align": "left",
+        "role": "label",
+        "href": null
+      },
+      {
+        "type": "rect",
+        "x": 174.0,
+        "y": 353,
+        "w": 658.3949843260189,
+        "h": 21,
+        "color": "#246b6b"
+      },
+      {
+        "type": "rect",
+        "x": 833.3949843260189,
+        "y": 353,
+        "w": 68.60501567398114,
+        "h": 21,
+        "color": "#5263a6"
+      },
+      {
+        "type": "text",
+        "text": "3,628 training routines",
+        "x": 350,
+        "y": 350,
+        "w": 330,
+        "h": 28,
+        "size": 17,
+        "color": "#ffffff",
+        "bold": true,
+        "align": "center",
+        "role": "label",
+        "href": null
+      },
+      {
+        "type": "line",
+        "x1": 832.3949843260189,
+        "y1": 190,
+        "x2": 832.3949843260189,
+        "y2": 378,
+        "color": "#5263a6",
+        "width": 1.5,
+        "dash": true
+      },
+      {
+        "type": "text",
+        "text": "Model frozen",
+        "x": 665,
+        "y": 184,
+        "w": 150,
+        "h": 24,
+        "size": 14,
+        "color": "#5263a6",
+        "bold": false,
+        "align": "right",
+        "role": "label",
+        "href": null
+      },
+      {
+        "type": "text",
+        "text": "1,094 routines · 3 test meets",
+        "x": 635,
+        "y": 381,
+        "w": 274,
+        "h": 24,
+        "size": 15,
+        "color": "#5263a6",
+        "bold": false,
+        "align": "right",
+        "role": "label",
+        "href": null
+      },
+      {
+        "type": "text",
+        "text": "For each target",
+        "x": 48,
+        "y": 426,
+        "w": 160,
+        "h": 24,
+        "size": 15,
+        "color": "#1e3037",
+        "bold": true,
+        "align": "left",
+        "role": "label",
+        "href": null
+      },
+      {
+        "type": "line",
+        "x1": 218,
+        "y1": 460,
+        "x2": 895,
+        "y2": 460,
+        "color": "#c7d1d4",
+        "width": 1.4,
+        "dash": false
+      },
+      {
+        "type": "rect",
+        "x": 225,
+        "y": 450,
+        "w": 125,
+        "h": 18,
+        "color": "#246b6b"
+      },
+      {
+        "type": "rect",
+        "x": 413,
+        "y": 450,
+        "w": 130,
+        "h": 18,
+        "color": "#246b6b"
+      },
+      {
+        "type": "text",
+        "text": "Completed earlier meets",
+        "x": 234,
+        "y": 426,
+        "w": 320,
+        "h": 23,
+        "size": 16,
+        "color": "#246b6b",
+        "bold": false,
+        "align": "left",
+        "role": "label",
+        "href": null
+      },
+      {
+        "type": "line",
+        "x1": 558,
+        "y1": 459,
+        "x2": 602,
+        "y2": 459,
+        "color": "#246b6b",
+        "width": 2,
+        "dash": false
+      },
+      {
+        "type": "polygon",
+        "points": [
+          [
+            602,
+            459
+          ],
+          [
+            594.0,
+            455.2
+          ],
+          [
+            594.0,
+            462.8
+          ]
+        ],
+        "color": "#246b6b"
+      },
+      {
+        "type": "line",
+        "x1": 616,
+        "y1": 423,
+        "x2": 616,
+        "y2": 492,
+        "color": "#5263a6",
+        "width": 1.4,
+        "dash": true
+      },
+      {
+        "type": "rect",
+        "x": 655,
+        "y": 450,
+        "w": 225,
+        "h": 18,
+        "color": "#e9eeef"
+      },
+      {
+        "type": "text",
+        "text": "Target meet",
+        "x": 677,
+        "y": 426,
+        "w": 210,
+        "h": 24,
+        "size": 16,
+        "color": "#5a6b71",
+        "bold": false,
+        "align": "left",
+        "role": "label",
+        "href": null
+      },
+      {
+        "type": "text",
+        "text": "Earlier end < target start",
+        "x": 230,
+        "y": 476,
+        "w": 340,
+        "h": 22,
+        "size": 15,
+        "color": "#246b6b",
+        "bold": false,
+        "align": "left",
+        "role": "label",
+        "href": null
+      },
+      {
+        "type": "text",
+        "text": "Same-meet rounds excluded",
+        "x": 652,
+        "y": 477,
+        "w": 247,
+        "h": 21,
+        "size": 13.8,
+        "color": "#5a6b71",
+        "bold": false,
+        "align": "left",
+        "role": "label",
+        "href": null
+      }
+    ]
+  },
+  {
+    "slide": 4,
+    "elements": [
+      {
+        "type": "text",
+        "text": "History helps; model complexity adds less",
+        "x": 48,
+        "y": 31,
+        "w": 864,
+        "h": 55,
+        "size": 30,
+        "color": "#1e3037",
+        "bold": true,
+        "align": "left",
+        "role": "title",
+        "href": null
+      },
+      {
+        "type": "line",
+        "x1": 48,
+        "y1": 505,
+        "x2": 912,
+        "y2": 505,
+        "color": "#d5dfe1",
+        "width": 0.6,
+        "dash": false
+      },
+      {
+        "type": "text",
+        "text": "Nathaniel Maretzki · STAT GU 4241",
+        "x": 48,
+        "y": 515,
+        "w": 700,
+        "h": 16,
+        "size": 10.5,
+        "color": "#5a6b71",
+        "bold": false,
+        "align": "left",
+        "role": "footer",
+        "href": null
+      },
+      {
+        "type": "text",
+        "text": "04 / 08",
+        "x": 844,
+        "y": 514,
+        "w": 68,
+        "h": 20,
+        "size": 12,
+        "color": "#5a6b71",
+        "bold": false,
+        "align": "right",
+        "role": "footer",
+        "href": null
+      },
+      {
+        "type": "figure",
+        "name": "04_all_model_rmse",
+        "x": 48,
+        "y": 103,
+        "w": 864,
+        "h": 378
+      },
+      {
+        "type": "text",
+        "text": "95% athlete-cluster intervals · conditional on three test meets",
+        "x": 48,
+        "y": 481,
+        "w": 865,
+        "h": 23,
+        "size": 14,
+        "color": "#5a6b71",
+        "bold": false,
+        "align": "left",
+        "role": "caption",
+        "href": null
+      }
+    ]
+  },
+  {
+    "slide": 5,
+    "elements": [
+      {
+        "type": "text",
+        "text": "Long-run history carries most of the signal",
+        "x": 48,
+        "y": 31,
+        "w": 864,
+        "h": 55,
+        "size": 30,
+        "color": "#1e3037",
+        "bold": true,
+        "align": "left",
+        "role": "title",
+        "href": null
+      },
+      {
+        "type": "line",
+        "x1": 48,
+        "y1": 505,
+        "x2": 912,
+        "y2": 505,
+        "color": "#d5dfe1",
+        "width": 0.6,
+        "dash": false
+      },
+      {
+        "type": "text",
+        "text": "Nathaniel Maretzki · STAT GU 4241",
+        "x": 48,
+        "y": 515,
+        "w": 700,
+        "h": 16,
+        "size": 10.5,
+        "color": "#5a6b71",
+        "bold": false,
+        "align": "left",
+        "role": "footer",
+        "href": null
+      },
+      {
+        "type": "text",
+        "text": "05 / 08",
+        "x": 844,
+        "y": 514,
+        "w": 68,
+        "h": 20,
+        "size": 12,
+        "color": "#5a6b71",
+        "bold": false,
+        "align": "right",
+        "role": "footer",
+        "href": null
+      },
+      {
+        "type": "figure",
+        "name": "05_ablation_and_apparatus",
+        "x": 48,
+        "y": 103,
+        "w": 864,
+        "h": 378
+      },
+      {
+        "type": "text",
+        "text": "Same test routines · separately tuned ablations · descriptive apparatus comparisons",
+        "x": 48,
+        "y": 482,
+        "w": 864,
+        "h": 21,
+        "size": 13.8,
+        "color": "#5a6b71",
+        "bold": false,
+        "align": "left",
+        "role": "caption",
+        "href": null
+      }
+    ]
+  },
+  {
+    "slide": 6,
+    "elements": [
+      {
+        "type": "text",
+        "text": "Individual routines remain hard to pin down",
+        "x": 48,
+        "y": 31,
+        "w": 864,
+        "h": 55,
+        "size": 30,
+        "color": "#1e3037",
+        "bold": true,
+        "align": "left",
+        "role": "title",
+        "href": null
+      },
+      {
+        "type": "line",
+        "x1": 48,
+        "y1": 505,
+        "x2": 912,
+        "y2": 505,
+        "color": "#d5dfe1",
+        "width": 0.6,
+        "dash": false
+      },
+      {
+        "type": "text",
+        "text": "Nathaniel Maretzki · STAT GU 4241",
+        "x": 48,
+        "y": 515,
+        "w": 700,
+        "h": 16,
+        "size": 10.5,
+        "color": "#5a6b71",
+        "bold": false,
+        "align": "left",
+        "role": "footer",
+        "href": null
+      },
+      {
+        "type": "text",
+        "text": "06 / 08",
+        "x": 844,
+        "y": 514,
+        "w": 68,
+        "h": 20,
+        "size": 12,
+        "color": "#5a6b71",
+        "bold": false,
+        "align": "right",
+        "role": "footer",
+        "href": null
+      },
+      {
+        "type": "figure",
+        "name": "06_intervals_and_cold_starts",
+        "x": 48,
+        "y": 103,
+        "w": 864,
+        "h": 378
+      },
+      {
+        "type": "text",
+        "text": "Illustrative routines; overall coverage uses all 1,094 test outcomes.",
+        "x": 48,
+        "y": 482,
+        "w": 864,
+        "h": 21,
+        "size": 14,
+        "color": "#5a6b71",
+        "bold": false,
+        "align": "left",
+        "role": "caption",
+        "href": null
+      }
+    ]
+  },
+  {
+    "slide": 7,
+    "elements": [
+      {
+        "type": "text",
+        "text": "Useful signal comes with substantial uncertainty",
+        "x": 48,
+        "y": 31,
+        "w": 864,
+        "h": 55,
+        "size": 30,
+        "color": "#1e3037",
+        "bold": true,
+        "align": "left",
+        "role": "title",
+        "href": null
+      },
+      {
+        "type": "line",
+        "x1": 48,
+        "y1": 505,
+        "x2": 912,
+        "y2": 505,
+        "color": "#d5dfe1",
+        "width": 0.6,
+        "dash": false
+      },
+      {
+        "type": "text",
+        "text": "Nathaniel Maretzki · STAT GU 4241",
+        "x": 48,
+        "y": 515,
+        "w": 700,
+        "h": 16,
+        "size": 10.5,
+        "color": "#5a6b71",
+        "bold": false,
+        "align": "left",
+        "role": "footer",
+        "href": null
+      },
+      {
+        "type": "text",
+        "text": "07 / 08",
+        "x": 844,
+        "y": 514,
+        "w": 68,
+        "h": 20,
+        "size": 12,
+        "color": "#5a6b71",
+        "bold": false,
+        "align": "right",
+        "role": "footer",
+        "href": null
+      },
+      {
+        "type": "text",
+        "text": "History helps",
+        "x": 48,
+        "y": 130,
+        "w": 266,
+        "h": 32,
+        "size": 20,
+        "color": "#1e3037",
+        "bold": true,
+        "align": "left",
+        "role": "label",
+        "href": null
+      },
+      {
+        "type": "text",
+        "text": "9.7%",
+        "x": 48,
+        "y": 183,
+        "w": 260,
+        "h": 68,
+        "size": 48,
+        "color": "#246b6b",
+        "bold": true,
+        "align": "left",
+        "role": "label",
+        "href": null
+      },
+      {
+        "type": "text",
+        "text": "lower RMSE",
+        "x": 49,
+        "y": 248,
+        "w": 245,
+        "h": 29,
+        "size": 19,
+        "color": "#1e3037",
+        "bold": false,
+        "align": "left",
+        "role": "label",
+        "href": null
+      },
+      {
+        "type": "text",
+        "text": "0.618 → 0.558",
+        "x": 49,
+        "y": 305,
+        "w": 255,
+        "h": 42,
+        "size": 28,
+        "color": "#246b6b",
+        "bold": false,
+        "align": "left",
+        "role": "label",
+        "href": null
+      },
+      {
+        "type": "text",
+        "text": "Historical mean → elastic net",
+        "x": 49,
+        "y": 353,
+        "w": 270,
+        "h": 24,
+        "size": 15,
+        "color": "#5a6b71",
+        "bold": false,
+        "align": "left",
+        "role": "label",
+        "href": null
+      },
+      {
+        "type": "text",
+        "text": "Simple models compete",
+        "x": 353,
+        "y": 130,
+        "w": 280,
+        "h": 32,
+        "size": 20,
+        "color": "#1e3037",
+        "bold": true,
+        "align": "left",
+        "role": "label",
+        "href": null
+      },
+      {
+        "type": "text",
+        "text": "0.558 / 0.572",
+        "x": 353,
+        "y": 192,
+        "w": 275,
+        "h": 55,
+        "size": 34,
+        "color": "#246b6b",
+        "bold": true,
+        "align": "left",
+        "role": "label",
+        "href": null
+      },
+      {
+        "type": "text",
+        "text": "Elastic net / pooled",
+        "x": 354,
+        "y": 251,
+        "w": 265,
+        "h": 28,
+        "size": 18,
+        "color": "#1e3037",
+        "bold": false,
+        "align": "left",
+        "role": "label",
+        "href": null
+      },
+      {
+        "type": "text",
+        "text": "0.014-point gap",
+        "x": 354,
+        "y": 309,
+        "w": 264,
+        "h": 34,
+        "size": 24,
+        "color": "#246b6b",
+        "bold": false,
+        "align": "left",
+        "role": "label",
+        "href": null
+      },
+      {
+        "type": "text",
+        "text": "Test RMSE (E-score points)",
+        "x": 354,
+        "y": 353,
+        "w": 275,
+        "h": 24,
+        "size": 15,
+        "color": "#5a6b71",
+        "bold": false,
+        "align": "left",
+        "role": "label",
+        "href": null
+      },
+      {
+        "type": "text",
+        "text": "Forecasts remain uncertain",
+        "x": 659,
+        "y": 130,
+        "w": 257,
+        "h": 52,
+        "size": 20,
+        "color": "#1e3037",
+        "bold": true,
+        "align": "left",
+        "role": "label",
+        "href": null
+      },
+      {
+        "type": "text",
+        "text": "1.43",
+        "x": 659,
+        "y": 191,
+        "w": 255,
+        "h": 60,
+        "size": 45,
+        "color": "#246b6b",
+        "bold": true,
+        "align": "left",
+        "role": "label",
+        "href": null
+      },
+      {
+        "type": "text",
+        "text": "points mean interval width",
+        "x": 659,
+        "y": 251,
+        "w": 253,
+        "h": 46,
+        "size": 17,
+        "color": "#1e3037",
+        "bold": false,
+        "align": "left",
+        "role": "label",
+        "href": null
+      },
+      {
+        "type": "text",
+        "text": "0.904",
+        "x": 659,
+        "y": 309,
+        "w": 123,
+        "h": 37,
+        "size": 27,
+        "color": "#b56346",
+        "bold": true,
+        "align": "left",
+        "role": "label",
+        "href": null
+      },
+      {
+        "type": "text",
+        "text": "cold-start RMSE",
+        "x": 659,
+        "y": 353,
+        "w": 252,
+        "h": 26,
+        "size": 16,
+        "color": "#5a6b71",
+        "bold": false,
+        "align": "left",
+        "role": "label",
+        "href": null
+      },
+      {
+        "type": "text",
+        "text": "Next external test",
+        "x": 48,
+        "y": 408,
+        "w": 310,
+        "h": 25,
+        "size": 15,
+        "color": "#5a6b71",
+        "bold": false,
+        "align": "left",
+        "role": "label",
+        "href": null
+      },
+      {
+        "type": "text",
+        "text": "Lock procedure",
+        "x": 48,
+        "y": 446,
+        "w": 250,
+        "h": 36,
+        "size": 23,
+        "color": "#1e3037",
+        "bold": true,
+        "align": "left",
+        "role": "prose",
+        "href": null
+      },
+      {
+        "type": "line",
+        "x1": 287,
+        "y1": 461,
+        "x2": 395,
+        "y2": 461,
+        "color": "#1e3037",
+        "width": 2,
+        "dash": false
+      },
+      {
+        "type": "polygon",
+        "points": [
+          [
+            395,
+            461
+          ],
+          [
+            387.0,
+            457.2
+          ],
+          [
+            387.0,
+            464.8
+          ]
+        ],
+        "color": "#1e3037"
+      },
+      {
+        "type": "text",
+        "text": "Independent future season",
+        "x": 430,
+        "y": 446,
+        "w": 482,
+        "h": 38,
+        "size": 23,
+        "color": "#1e3037",
+        "bold": true,
+        "align": "left",
+        "role": "prose",
+        "href": null
+      }
+    ]
+  },
+  {
+    "slide": 8,
+    "elements": [
+      {
+        "type": "text",
+        "text": "References and contributions",
+        "x": 48,
+        "y": 31,
+        "w": 864,
+        "h": 55,
+        "size": 30,
+        "color": "#1e3037",
+        "bold": true,
+        "align": "left",
+        "role": "title",
+        "href": null
+      },
+      {
+        "type": "line",
+        "x1": 48,
+        "y1": 505,
+        "x2": 912,
+        "y2": 505,
+        "color": "#d5dfe1",
+        "width": 0.6,
+        "dash": false
+      },
+      {
+        "type": "text",
+        "text": "Nathaniel Maretzki · STAT GU 4241",
+        "x": 48,
+        "y": 515,
+        "w": 700,
+        "h": 16,
+        "size": 10.5,
+        "color": "#5a6b71",
+        "bold": false,
+        "align": "left",
+        "role": "footer",
+        "href": null
+      },
+      {
+        "type": "text",
+        "text": "08 / 08",
+        "x": 844,
+        "y": 514,
+        "w": 68,
+        "h": 20,
+        "size": 12,
+        "color": "#5a6b71",
+        "bold": false,
+        "align": "right",
+        "role": "footer",
+        "href": null
+      },
+      {
+        "type": "text",
+        "text": "Data and gymnastics",
+        "x": 48,
+        "y": 108,
+        "w": 418,
+        "h": 27,
+        "size": 18,
+        "color": "#246b6b",
+        "bold": true,
+        "align": "left",
+        "role": "label",
+        "href": null
+      },
+      {
+        "type": "text",
+        "text": "Statistical methods",
+        "x": 505,
+        "y": 108,
+        "w": 407,
+        "h": 27,
+        "size": 18,
+        "color": "#246b6b",
+        "bold": true,
+        "align": "left",
+        "role": "label",
+        "href": null
+      },
+      {
+        "type": "text",
+        "text": "UCSAS (2024). USOPC gymnastics dataset.",
+        "x": 48,
+        "y": 149,
+        "w": 414,
+        "h": 26,
+        "size": 14.5,
+        "color": "#1e3037",
+        "bold": false,
+        "align": "left",
+        "role": "label",
+        "href": "https://github.com/ucsas/gym2024data"
+      },
+      {
+        "type": "text",
+        "text": "github.com/ucsas/gym2024data",
+        "x": 48,
+        "y": 172,
+        "w": 414,
+        "h": 23,
+        "size": 13.5,
+        "color": "#5a6b71",
+        "bold": false,
+        "align": "left",
+        "role": "label",
+        "href": "https://github.com/ucsas/gym2024data"
+      },
+      {
+        "type": "text",
+        "text": "Mack et al. (2019). Modeling judges’ scores.",
+        "x": 48,
+        "y": 201,
+        "w": 414,
+        "h": 26,
+        "size": 14.5,
+        "color": "#1e3037",
+        "bold": false,
+        "align": "left",
+        "role": "label",
+        "href": "https://doi.org/10.2174/1875399X01912010001"
+      },
+      {
+        "type": "text",
+        "text": "Open Sports Sciences Journal 12: 1–9.",
+        "x": 48,
+        "y": 224,
+        "w": 414,
+        "h": 23,
+        "size": 13.5,
+        "color": "#5a6b71",
+        "bold": false,
+        "align": "left",
+        "role": "label",
+        "href": "https://doi.org/10.2174/1875399X01912010001"
+      },
+      {
+        "type": "text",
+        "text": "Hu et al. (2026). Markerless score prediction.",
+        "x": 48,
+        "y": 253,
+        "w": 414,
+        "h": 26,
+        "size": 14.5,
+        "color": "#1e3037",
+        "bold": false,
+        "align": "left",
+        "role": "label",
+        "href": "https://doi.org/10.3390/app16178523"
+      },
+      {
+        "type": "text",
+        "text": "Applied Sciences 16: 8523.",
+        "x": 48,
+        "y": 276,
+        "w": 414,
+        "h": 23,
+        "size": 13.5,
+        "color": "#5a6b71",
+        "bold": false,
+        "align": "left",
+        "role": "label",
+        "href": "https://doi.org/10.3390/app16178523"
+      },
+      {
+        "type": "text",
+        "text": "Nagib et al.; Ravichandran & Thomas (2024).",
+        "x": 48,
+        "y": 305,
+        "w": 414,
+        "h": 26,
+        "size": 14.5,
+        "color": "#1e3037",
+        "bold": false,
+        "align": "left",
+        "role": "label",
+        "href": "https://statds.org/events/ucsas2024/sessions.html"
+      },
+      {
+        "type": "text",
+        "text": "UCSAS forecasting and team-selection abstracts.",
+        "x": 48,
+        "y": 328,
+        "w": 414,
+        "h": 23,
+        "size": 13.5,
+        "color": "#5a6b71",
+        "bold": false,
+        "align": "left",
+        "role": "label",
+        "href": "https://statds.org/events/ucsas2024/sessions.html"
+      },
+      {
+        "type": "text",
+        "text": "Zou & Hastie (2005). Elastic net.",
+        "x": 505,
+        "y": 149,
+        "w": 407,
+        "h": 26,
+        "size": 14.5,
+        "color": "#1e3037",
+        "bold": false,
+        "align": "left",
+        "role": "label",
+        "href": "https://doi.org/10.1111/j.1467-9868.2005.00503.x"
+      },
+      {
+        "type": "text",
+        "text": "JRSS B 67: 301–320.",
+        "x": 505,
+        "y": 172,
+        "w": 407,
+        "h": 23,
+        "size": 13.5,
+        "color": "#5a6b71",
+        "bold": false,
+        "align": "left",
+        "role": "label",
+        "href": "https://doi.org/10.1111/j.1467-9868.2005.00503.x"
+      },
+      {
+        "type": "text",
+        "text": "Breiman (2001). Random forests.",
+        "x": 505,
+        "y": 201,
+        "w": 407,
+        "h": 26,
+        "size": 14.5,
+        "color": "#1e3037",
+        "bold": false,
+        "align": "left",
+        "role": "label",
+        "href": "https://doi.org/10.1023/A:1010933404324"
+      },
+      {
+        "type": "text",
+        "text": "Machine Learning 45: 5–32.",
+        "x": 505,
+        "y": 224,
+        "w": 407,
+        "h": 23,
+        "size": 13.5,
+        "color": "#5a6b71",
+        "bold": false,
+        "align": "left",
+        "role": "label",
+        "href": "https://doi.org/10.1023/A:1010933404324"
+      },
+      {
+        "type": "text",
+        "text": "Friedman (2001). Gradient boosting.",
+        "x": 505,
+        "y": 253,
+        "w": 407,
+        "h": 26,
+        "size": 14.5,
+        "color": "#1e3037",
+        "bold": false,
+        "align": "left",
+        "role": "label",
+        "href": "https://doi.org/10.1214/aos/1013203451"
+      },
+      {
+        "type": "text",
+        "text": "Annals of Statistics 29: 1189–1232.",
+        "x": 505,
+        "y": 276,
+        "w": 407,
+        "h": 23,
+        "size": 13.5,
+        "color": "#5a6b71",
+        "bold": false,
+        "align": "left",
+        "role": "label",
+        "href": "https://doi.org/10.1214/aos/1013203451"
+      },
+      {
+        "type": "text",
+        "text": "Koenker & Bassett (1978). Regression quantiles.",
+        "x": 505,
+        "y": 305,
+        "w": 407,
+        "h": 26,
+        "size": 14.5,
+        "color": "#1e3037",
+        "bold": false,
+        "align": "left",
+        "role": "label",
+        "href": "https://doi.org/10.2307/1913643"
+      },
+      {
+        "type": "text",
+        "text": "Econometrica 46: 33–50.",
+        "x": 505,
+        "y": 328,
+        "w": 407,
+        "h": 23,
+        "size": 13.5,
+        "color": "#5a6b71",
+        "bold": false,
+        "align": "left",
+        "role": "label",
+        "href": "https://doi.org/10.2307/1913643"
+      },
+      {
+        "type": "line",
+        "x1": 48,
+        "y1": 373,
+        "x2": 912,
+        "y2": 373,
+        "color": "#c9d5d8",
+        "width": 0.7,
+        "dash": false
+      },
+      {
+        "type": "text",
+        "text": "Author",
+        "x": 48,
+        "y": 389,
+        "w": 118,
+        "h": 25,
+        "size": 16,
+        "color": "#246b6b",
+        "bold": true,
+        "align": "left",
+        "role": "label",
+        "href": null
+      },
+      {
+        "type": "text",
+        "text": "Research question, gymnastics motivation, dataset choice, initial modeling plan, and overall project direction.",
+        "x": 179,
+        "y": 389,
+        "w": 733,
+        "h": 44,
+        "size": 15.2,
+        "color": "#1e3037",
+        "bold": false,
+        "align": "left",
+        "role": "prose",
+        "href": null
+      },
+      {
+        "type": "text",
+        "text": "AI assistance",
+        "x": 48,
+        "y": 442,
+        "w": 128,
+        "h": 28,
+        "size": 16,
+        "color": "#246b6b",
+        "bold": true,
+        "align": "left",
+        "role": "label",
+        "href": null
+      },
+      {
+        "type": "text",
+        "text": "OpenAI Codex: implementation, debugging, model execution, source checks, visualization, drafting, and revision.",
+        "x": 179,
+        "y": 442,
+        "w": 733,
+        "h": 44,
+        "size": 15.2,
+        "color": "#1e3037",
+        "bold": false,
+        "align": "left",
+        "role": "prose",
+        "href": null
+      }
+    ]
+  }
+]

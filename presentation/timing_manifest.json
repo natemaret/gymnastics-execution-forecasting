@@ -1,0 +1,71 @@
+{
+  "suggested_total_seconds": 300,
+  "slide_resolution": "1920 × 1080",
+  "timing_note": "Spoken script only; supporting details are not included in the five-minute rehearsal guide",
+  "slides": [
+    {
+      "slide": 1,
+      "title": "Can past routines predict future execution scores?",
+      "suggested_start_seconds": 0,
+      "suggested_duration_seconds": 30,
+      "script_words": 73,
+      "supporting_note_words": 80
+    },
+    {
+      "slide": 2,
+      "title": "An audited archive yields 8,392 routines",
+      "suggested_start_seconds": 30,
+      "suggested_duration_seconds": 36,
+      "script_words": 82,
+      "supporting_note_words": 68
+    },
+    {
+      "slide": 3,
+      "title": "Only completed meets can inform a forecast",
+      "suggested_start_seconds": 66,
+      "suggested_duration_seconds": 45,
+      "script_words": 98,
+      "supporting_note_words": 85
+    },
+    {
+      "slide": 4,
+      "title": "History helps; model complexity adds less",
+      "suggested_start_seconds": 111,
+      "suggested_duration_seconds": 48,
+      "script_words": 97,
+      "supporting_note_words": 92
+    },
+    {
+      "slide": 5,
+      "title": "Long-run history carries most of the signal",
+      "suggested_start_seconds": 159,
+      "suggested_duration_seconds": 43,
+      "script_words": 90,
+      "supporting_note_words": 77
+    },
+    {
+      "slide": 6,
+      "title": "Individual routines remain hard to pin down",
+      "suggested_start_seconds": 202,
+      "suggested_duration_seconds": 43,
+      "script_words": 98,
+      "supporting_note_words": 97
+    },
+    {
+      "slide": 7,
+      "title": "Useful signal comes with substantial uncertainty",
+      "suggested_start_seconds": 245,
+      "suggested_duration_seconds": 30,
+      "script_words": 74,
+      "supporting_note_words": 83
+    },
+    {
+      "slide": 8,
+      "title": "References and contributions",
+      "suggested_start_seconds": 275,
+      "suggested_duration_seconds": 25,
+      "script_words": 61,
+      "supporting_note_words": 62
+    }
+  ]
+}

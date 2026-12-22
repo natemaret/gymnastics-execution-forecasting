@@ -1,0 +1,4 @@
+period,routines,athletes,events,prior_events_median,E_mean,E_sd
+Train,3628,366,32,2,7.556343991,0.9798365788
+Test: prior history,1094,215,3,2,7.647334552,0.8982828305
+Test: no history,280,79,3,0,7.430275,1.08683734

@@ -1,0 +1,14 @@
+feature,coefficient,abs_coefficient
+apparatus__Apparatus_VT,0.7720570155,0.7720570155
+history__hist_mean_e,0.2876114915,0.2876114915
+apparatus__Apparatus_BB,-0.2438693867,0.2438693867
+history__hist_mean_d,0.114720478,0.114720478
+history__recent3_e,0.1032586234,0.1032586234
+history__last_e,0.02369425669,0.02369425669
+apparatus__Apparatus_UB,-0.02023053467,0.02023053467
+history__days_since,-0.0004091184932,0.0004091184932
+apparatus__Apparatus_FX,0,0
+history__last_d,0,0
+history__hist_sd_e,-0,0
+history__n_prior,0,0
+history__n_events,-0,0

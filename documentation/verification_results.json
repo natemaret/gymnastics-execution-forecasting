@@ -1,0 +1,235 @@
+{
+  "all_passed": true,
+  "checks": [
+    {
+      "check": "Raw data checksum matches provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Primary test row identifiers unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "No clean key duplicated",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Positive bounded targets",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Every recorded history ends before target competition",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Chronological training / test separation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "No event shared between training and test",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Identical primary test cohort across models",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Independent raw-record reconstruction of 35 random histories",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Model selected solely by recorded validation criterion",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Saved Elastic net reproduces test predictions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Elastic net design excludes current scores and identities",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Saved Random forest reproduces test predictions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Random forest design excludes current scores and identities",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Saved Gradient boosting reproduces test predictions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Gradient boosting design excludes current scores and identities",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Apparatus mean reported MAE/RMSE match saved observations",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Historical mean reported MAE/RMSE match saved observations",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Last event reported MAE/RMSE match saved observations",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Pooled history reported MAE/RMSE match saved observations",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Elastic net reported MAE/RMSE match saved observations",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Random forest reported MAE/RMSE match saved observations",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Gradient boosting reported MAE/RMSE match saved observations",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Prediction intervals are ordered",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Interval coverage matches saved outcomes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Main report at most ten pages",
+      "passed": true,
+      "detail": "10 pages including references"
+    },
+    {
+      "check": "Report includes Abstract",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Report includes Related work",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Report includes Research questions and contributions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Report includes Acknowledgments and AI-use statement",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Report includes References",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Report includes Nathaniel Maretzki",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Principal computed result appears in PDF: 0.558",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Principal computed result appears in PDF: 0.618",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Principal computed result appears in PDF: 9.7%",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Principal computed result appears in PDF: 84.2%",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PDF text remains inside page bounds",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "No missing-glyph boxes in extracted text",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "All six final figures exported in PNG and vector PDF",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Presentation has eight slides",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Editable PowerPoint has eight slides",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Every PowerPoint slide contains its script in speaker notes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PowerPoint shapes remain inside slide bounds",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Suggested slide timings sum to five minutes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Script contains narration for every slide",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "No video or audio deliverable included",
+      "passed": true,
+      "detail": ""
+    }
+  ]
+}

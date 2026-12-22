@@ -1,0 +1,93 @@
+{
+  "slides": 8,
+  "spoken_seconds": 300,
+  "narrative_word_definition": "Titles plus prose/captions, excluding data labels, axes, diagram labels, repeated footer, and slide 8. Baseline uses the previous title/subtitle/bullets.",
+  "previous_narrative_words_slides_1_to_7": 288,
+  "new_narrative_words_slides_1_to_7": 99,
+  "narrative_reduction_fraction": 0.65625,
+  "new_narrative_words_by_slide": [
+    21,
+    11,
+    7,
+    15,
+    18,
+    16,
+    11
+  ],
+  "primary_visual_region_fraction_substantive_slides_2_to_7": 0.65,
+  "native_text_overlap": [],
+  "figure_text_clipping": {
+    "01_history_to_forecast": [],
+    "02_apparatus_counts": [],
+    "04_all_model_rmse": [],
+    "05_ablation_and_apparatus": [],
+    "06_intervals_and_cold_starts": []
+  },
+  "figures": {
+    "01_history_to_forecast": {
+      "source_files": [
+        "data/processed/clean_routines.csv",
+        "artifacts/test_prediction_intervals.csv"
+      ],
+      "figure_inches": [
+        12.0,
+        4.15
+      ],
+      "text_outside_canvas": []
+    },
+    "02_apparatus_counts": {
+      "source_files": [
+        "tables/apparatus_data_summary.csv"
+      ],
+      "figure_inches": [
+        7.2,
+        2.6
+      ],
+      "text_outside_canvas": []
+    },
+    "04_all_model_rmse": {
+      "source_files": [
+        "tables/test_model_comparison.csv"
+      ],
+      "figure_inches": [
+        12.0,
+        5.25
+      ],
+      "text_outside_canvas": []
+    },
+    "05_ablation_and_apparatus": {
+      "source_files": [
+        "tables/feature_ablations.csv",
+        "tables/subgroup_performance.csv"
+      ],
+      "figure_inches": [
+        12.0,
+        5.25
+      ],
+      "text_outside_canvas": []
+    },
+    "06_intervals_and_cold_starts": {
+      "source_files": [
+        "artifacts/test_prediction_intervals.csv",
+        "tables/prediction_interval_evaluation.csv",
+        "tables/cold_start_performance.csv"
+      ],
+      "figure_inches": [
+        12.0,
+        5.25
+      ],
+      "text_outside_canvas": []
+    }
+  },
+  "minimum_chart_font_points": 15.5,
+  "integrity": [
+    "Seven methods shown, including all three learned models with full history features",
+    "Elastic net highlighted by recorded forward-validation selection",
+    "Ablation and apparatus axes share 0–0.88 RMSE limits",
+    "Prediction intervals and examples read from saved held-out predictions",
+    "Illustrations selected without using outcomes or errors",
+    "1.43 is mean predictive-interval width, not a confidence interval",
+    "All contributions and AI assistance retained",
+    "No video or audio created"
+  ]
+}

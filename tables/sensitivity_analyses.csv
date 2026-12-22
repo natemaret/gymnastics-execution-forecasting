@@ -1,0 +1,50 @@
+analysis,model,n,mae,rmse,bias
+History frozen at Sep 1,Apparatus mean,1094,0.5113375758,0.6710519506,-0.05183120344
+At least 2 prior events,Apparatus mean,747,0.521260043,0.6785594432,-0.08575681863
+Equal weight per athlete,Apparatus mean,215,0.5063048203,0.6781609409,
+Equal weight per Competition,Apparatus mean,3,0.5351133746,0.7035461122,
+Omit 2023 52nd FIG Artistic Gymnastics World Championships,Apparatus mean,369,0.5511994849,0.7227723358,0.07082408081
+Omit HANGZHOU 2022 19th Asian Games,Apparatus mean,980,0.5041987837,0.6605659216,-0.059647964
+Omit SANTIAGO 2023 XIX Pan American Games,Apparatus mean,839,0.5021444553,0.6594810704,-0.09664571421
+History frozen at Sep 1,Historical mean,1094,0.4416863853,0.6334626579,-0.01727926359
+At least 2 prior events,Historical mean,747,0.3970459764,0.5612527665,-0.01365893847
+Equal weight per athlete,Historical mean,215,0.445711849,0.6287048198,
+Equal weight per Competition,Historical mean,3,0.4405329755,0.6387310205,
+Omit 2023 52nd FIG Artistic Gymnastics World Championships,Historical mean,369,0.445723906,0.6533274763,0.004711282018
+Omit HANGZHOU 2022 19th Asian Games,Historical mean,980,0.4262782216,0.6124848161,-0.01196955663
+Omit SANTIAGO 2023 XIX Pan American Games,Historical mean,839,0.4271093487,0.6095410054,-0.03263438813
+History frozen at Sep 1,Last event,1094,0.4978955707,0.7191707867,-0.002072693196
+At least 2 prior events,Last event,747,0.4777675145,0.6961078807,0.01250178492
+Equal weight per athlete,Last event,215,0.5115653694,0.7350349333,
+Equal weight per Competition,Last event,3,0.4876546895,0.7120775167,
+Omit 2023 52nd FIG Artistic Gymnastics World Championships,Last event,369,0.4726619241,0.6957599723,0.03334439928
+Omit HANGZHOU 2022 19th Asian Games,Last event,980,0.4808813776,0.6999329955,6.43707483e-05
+Omit SANTIAGO 2023 XIX Pan American Games,Last event,839,0.4952222884,0.7171079213,-0.01269964243
+History frozen at Sep 1,Pooled history,1094,0.4242258345,0.5797936935,-0.003303728509
+At least 2 prior events,Pooled history,747,0.4093119363,0.5628770602,-0.01949605991
+Equal weight per athlete,Pooled history,215,0.4320415739,0.5936317628,
+Equal weight per Competition,Pooled history,3,0.4366791261,0.5973812339,
+Omit 2023 52nd FIG Artistic Gymnastics World Championships,Pooled history,369,0.4486430271,0.6151887186,0.07012975014
+Omit HANGZHOU 2022 19th Asian Games,Pooled history,980,0.4098195297,0.5641539759,6.122961812e-05
+Omit SANTIAGO 2023 XIX Pan American Games,Pooled history,839,0.4096419765,0.5608016608,-0.03829965106
+History frozen at Sep 1,Elastic net,1094,0.4100860797,0.5664194438,0.007274953515
+At least 2 prior events,Elastic net,747,0.4000538445,0.5510210609,0.00270397789
+Equal weight per athlete,Elastic net,215,0.4201761891,0.5794671032,
+Equal weight per Competition,Elastic net,3,0.4184285934,0.5836312933,
+Omit 2023 52nd FIG Artistic Gymnastics World Championships,Elastic net,369,0.4295638648,0.6025969692,0.05834619919
+Omit HANGZHOU 2022 19th Asian Games,Elastic net,980,0.3979349546,0.5508951311,0.009636767631
+Omit SANTIAGO 2023 XIX Pan American Games,Elastic net,839,0.3961964133,0.5463365225,-0.01914265116
+History frozen at Sep 1,Random forest,1094,0.4067314868,0.5598841284,0.003566185017
+At least 2 prior events,Random forest,747,0.3976950215,0.5464447048,-0.01159021964
+Equal weight per athlete,Random forest,215,0.4214208027,0.5774667523,
+Equal weight per Competition,Random forest,3,0.4165843088,0.5743231657,
+Omit 2023 52nd FIG Artistic Gymnastics World Championships,Random forest,369,0.4232577058,0.5884084633,0.04550542363
+Omit HANGZHOU 2022 19th Asian Games,Random forest,980,0.3949166502,0.5448581967,0.003075007476
+Omit SANTIAGO 2023 XIX Pan American Games,Random forest,839,0.3971520736,0.543418316,-0.02923443576
+History frozen at Sep 1,Gradient boosting,1094,0.4140660941,0.5693120934,-0.002513659595
+At least 2 prior events,Gradient boosting,747,0.4073005052,0.5592027102,-0.01505804887
+Equal weight per athlete,Gradient boosting,215,0.4253708971,0.5856075188,
+Equal weight per Competition,Gradient boosting,3,0.4201680862,0.5861113265,
+Omit 2023 52nd FIG Artistic Gymnastics World Championships,Gradient boosting,369,0.4246857408,0.5996282566,0.05400450036
+Omit HANGZHOU 2022 19th Asian Games,Gradient boosting,980,0.4010202628,0.5525228096,-0.003232315428
+Omit SANTIAGO 2023 XIX Pan American Games,Gradient boosting,839,0.4040977525,0.5530221964,-0.03050428784

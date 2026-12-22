@@ -1,0 +1,10 @@
+{
+  "repository": "https://github.com/ucsas/gym2024data",
+  "pinned_version": "2c853bf132c2c2e00bc8376b28f257b17745d75b",
+  "data_path": "cleandata/data_2022_2023.csv",
+  "download_url": "https://raw.githubusercontent.com/ucsas/gym2024data/2c853bf132c2c2e00bc8376b28f257b17745d75b/cleandata/data_2022_2023.csv",
+  "retrieved_date": "2026-12-21",
+  "sha256": "e45c9b8c3879b6af962b88df5a433f4be84cca13773b47fc6f853da169972e04",
+  "license_note": "Public repository. No explicit license file was present in the retrieved repository tree. Attribution and original source documentation retained; no redistribution license is inferred.",
+  "variable_definitions": "SOURCE_README.md"
+}

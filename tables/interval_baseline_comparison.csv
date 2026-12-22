@@ -1,0 +1,3 @@
+method,coverage,mean_width,interval_score,lower_miss_rate,upper_miss_rate
+Conditional quantile boosting,0.8418647166,1.431549823,1.922874218,0.09140767824,0.06672760512
+Training apparatus quantiles,0.8034734918,1.639447989,2.261048537,0.0831809872,0.113345521

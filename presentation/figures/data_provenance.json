@@ -1,0 +1,18 @@
+{
+  "inputs": [
+    "tables/test_model_comparison.csv",
+    "tables/feature_ablations.csv",
+    "tables/subgroup_performance.csv",
+    "tables/cold_start_performance.csv",
+    "artifacts/test_predictions.csv",
+    "artifacts/test_prediction_intervals.csv",
+    "data/processed/clean_routines.csv"
+  ],
+  "opening_row_id": 11757,
+  "opening_selection": "Earliest held-out event with beam qualification and >=4 prior events; forecast closest to the candidate-set median, then row ID. No outcome/error criterion.",
+  "interval_example_selection": "Within each apparatus, forecast median closest to the apparatus median forecast, then row ID. No outcome/error criterion. Illustrations are not used to estimate coverage.",
+  "metric_units": "execution-score points",
+  "bootstrap": "Existing 2,000 athlete-cluster percentile draws, conditional on fitted models and three test competitions",
+  "model_selection": "Full-feature elastic net chosen on forward validation, not realized test ranking",
+  "raw_source_sha256": "e45c9b8c3879b6af962b88df5a433f4be84cca13773b47fc6f853da169972e04"
+}

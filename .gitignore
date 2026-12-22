@@ -1,0 +1,16 @@
+.deps/
+.cache/
+.venv/
+__pycache__/
+.DS_Store
+
+# Files excluded from GitHub
+/submission_package.zip
+/*.pdf
+/*.png
+/documentation/feedback_screenshot_transcription.md
+/documentation/supplied_materials_extracted.json
+/documentation/deliverable_manifest.json
+/presentation/archive/
+.env
+.env.*
